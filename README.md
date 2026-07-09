@@ -1,4 +1,3 @@
-# sql_codes
 # SQL Practice Questions for School Management Database (Beginner to Intermediate). 
 This is a curated collection of 50+ SQL practice questions based on a real-world School Management Database. The exercises are organized into Beginner, and Intermediate levels, covering essential SQL concepts such as filtering, sorting, aggregation, joins, subqueries, views, stored procedures, triggers, and database design. Ideal for students, self-learners, and instructors looking for hands-on SQL practice using realistic academic data.
 
